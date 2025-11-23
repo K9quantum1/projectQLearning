@@ -1,0 +1,20 @@
+name: flappy-bird-gymnasium
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=11.8
+  - numpy
+  - gymnasium
+  - pygame
+  - matplotlib
+  - pip
+  - pip:
+    - flappy-bird-gymnasium
+
